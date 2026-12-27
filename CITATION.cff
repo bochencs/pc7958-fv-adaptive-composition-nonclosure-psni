@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this solution, please cite it as below."
+title: "Non-Closure of Fewster-Verch Instruments Under Adaptive Causal Composition: A PSNI-Preserving Three-Node Counterexample (PC-7958)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-27
